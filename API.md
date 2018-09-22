@@ -5,4 +5,4 @@
 
 ## [Chat](https://github.com/danconte72/lumen/wiki/Chat)
 
-## [Categoria](https://github.com/danconte72/lumen/wiki/Categoria)
+## [Categoria Notícia](https://github.com/danconte72/lumen/wiki/Categoria)
