@@ -3,7 +3,7 @@
 ## GET /chat/{protocolo}/mensagens
 Lista as mensagens.
 
-Parâmetros:
+Parametros:
 
 * protocolo: número do protocolo de atendimento.
 
@@ -31,7 +31,7 @@ Mensagens = [
 ## POST /chat/{protocolo}/mensagens
 Enviar mensagens.
 
-Parâmetros:
+Parametros:
 
 * texto,
 * data,
@@ -70,8 +70,8 @@ Para mensagens com falha no envio:
 
 ## POST /visitantes
 Cadastra visitante.
-3
-Parâmetros:
+
+Parametros:
 
 * nome,
 * telefone,
@@ -91,7 +91,7 @@ Parâmetros:
 ## POST /chat
 Inicia um chat.
 
-Parâmetros:
+Parametros:
 
 * uuId
 
@@ -107,7 +107,7 @@ Parâmetros:
 ## GET /chat/{protocolo}/atendente
 Direciona um atendente ao chat.
 
-Parâmetros:
+Parametros:
 
 * protocolo
 
@@ -123,7 +123,7 @@ Parâmetros:
 ## GET /chat/{protocolo}/finalizar
 Finaliza um chat.
 
-Parâmetros:
+Parametros:
 
 * protocolo
 
@@ -134,5 +134,6 @@ Parâmetros:
     }
 ]
 ```
+
 
 
