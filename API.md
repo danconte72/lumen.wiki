@@ -1,7 +1,7 @@
 # Documentação da API
 
 
-## [Usuário](https://github.com/danconte72/lumen/wiki/Usuario)
+## [Usuário](https://github.com/danconte72/lumen/wiki/Usuário)
 
 ## [Chat](https://github.com/danconte72/lumen/wiki/Chat)
 
