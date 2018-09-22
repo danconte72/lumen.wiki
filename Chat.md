@@ -50,19 +50,16 @@ Mensagens = [
 ```
 Para mensagens enviadas com sucesso:
 ```json
-    [
         {
             "status": "Ok.",
         }
-    ]
+  
 ```
 Para mensagens com falha no envio:
 ```json
-    [
         {
             "status": "Falha no envio.",
         }
-    ]
 ```
 # Cadastrar um Visitante
 
@@ -78,11 +75,9 @@ Parâmetros:
 * idlocal
 
 ```json
-[
     {
         "idVisitante": "1"
     }
-]
 ```
 # Criar novo chat
 
@@ -94,11 +89,9 @@ Parâmetros:
 * idVisitante
 
 ```json
-[
     {
         "protocolo": "p1"
     }
-]
 ```
 # Inserir um atendente
 
@@ -110,11 +103,9 @@ Parâmetros:
 * protocolo
 
 ```json
-[
     {
         "id": "26"
     }
-]
 ```
 # Finalizar chat
 
@@ -126,11 +117,9 @@ Parâmetros:
 * protocolo
 
 ```json
-[
     {
         "status": "Encerrado"
     }
-]
 ```
 
 
