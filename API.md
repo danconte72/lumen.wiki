@@ -11,4 +11,4 @@
 
 ## [Teste AUDIT](https://github.com/danconte72/lumen/wiki/TesteAUDIT)
 
-## [Teste AUDIT](https://github.com/danconte72/lumen/wiki/Relat%C3%B3rios)
+## [Relatórios](https://github.com/danconte72/lumen/wiki/Relat%C3%B3rios)
