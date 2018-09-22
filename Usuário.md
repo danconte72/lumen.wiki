@@ -4,7 +4,6 @@ lista usuário
 
 ```json 
     Usuarios = [
-
     { 
         "id" : "000001",
         "nome" : "volmar",
