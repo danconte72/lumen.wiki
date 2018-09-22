@@ -82,7 +82,7 @@ Parâmetros:
 ```json
 [
     {
-        "uuId": "1"
+        "idVisitante": "1"
     }
 ]
 ```
@@ -93,7 +93,7 @@ Inicia um chat.
 
 Parâmetros:
 
-* uuId
+* idVisitante
 
 ```json
 [
