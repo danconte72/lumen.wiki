@@ -28,7 +28,7 @@ lista usuário
 
 ## Cadastrar Usuário
 
-### POST /usuario/cadastrar
+### POST /cadastrar
 
 Adiciona um novo usúario
 
