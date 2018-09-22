@@ -29,3 +29,22 @@ lista usuário
 ];
 ```
 
+
+## Cadastrar Usuário
+
+### POST /usuario/cadastrar
+
+Adiciona um novo usúario
+
+Parametros
+
+- id
+- nome
+- eMail
+- login
+- senha
+- sexo
+- telefone
+- CPF
+- dataNasc
+
