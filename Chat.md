@@ -33,10 +33,10 @@ Enviar mensagens.
 
 Parâmetros:
 
-* texto,
-* data,
-* hora,
-* remetente: V para visitante e A para atendente,
+* texto
+* data
+* hora
+* remetente: V para visitante e A para atendente.
 * status: E para enviado e N para não enviado.
 ```json
 Mensagens = [
@@ -73,10 +73,10 @@ Cadastra visitante.
 
 Parâmetros:
 
-* nome,
-* telefone,
-* sexo,
-* idade,
+* nome
+* telefone
+* sexo
+* idade
 * idlocal
 
 ```json
