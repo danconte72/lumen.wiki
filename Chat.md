@@ -40,8 +40,6 @@ Parâmetros:
 Mensagens = [
     {
         "texto": "bom dia, tudo bem?",
-        "data": "22/09/2018",
-        "hora": "10:11",
         "remetente": "V",
         "status": "E"
     }
