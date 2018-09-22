@@ -34,8 +34,6 @@ Enviar mensagens.
 Parâmetros:
 
 * texto
-* data
-* hora
 * remetente: V para visitante e A para atendente.
 * status: E para enviado e N para não enviado.
 ```json
