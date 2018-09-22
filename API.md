@@ -1,18 +1,19 @@
 # Documentação da API
 
 
-## [Usuário](https://github.com/danconte72/lumen/wiki/Usuário)
-
-## [Chat](https://github.com/danconte72/lumen/wiki/Chat)
+## [Cargo](https://github.com/danconte72/lumen/wiki/Cargos)
 
 ## [Categoria Notícia](https://github.com/danconte72/lumen/wiki/Categoria)
 
-## [Local](https://github.com/danconte72/lumen/wiki/Local)
+## [Chat](https://github.com/danconte72/lumen/wiki/Chat)
 
-## [Teste AUDIT](https://github.com/danconte72/lumen/wiki/TesteAUDIT)
+## [Local](https://github.com/danconte72/lumen/wiki/Local)
 
 ## [Relatórios](https://github.com/danconte72/lumen/wiki/Relat%C3%B3rios)
 
+## [Teste AUDIT](https://github.com/danconte72/lumen/wiki/TesteAUDIT)
+
+## [Usuário](https://github.com/danconte72/lumen/wiki/Usuário)
+
 ## [Visitante](https://github.com/danconte72/lumen/wiki/Visitante)
 
-## [Cargo](https://github.com/danconte72/lumen/wiki/Cargos)
