@@ -8,3 +8,5 @@
 ## [Categoria Notícia](https://github.com/danconte72/lumen/wiki/Categoria)
 
 ## [Local](https://github.com/danconte72/lumen/wiki/Local)
+
+## [Teste AUDIT](https://github.com/danconte72/lumen/wiki/TesteAUDIT)
