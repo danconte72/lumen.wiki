@@ -2,3 +2,5 @@
 
 
 ## [Usuario](https://github.com/danconte72/lumen/wiki/Usuario)
+
+## [Chat](https://github.com/danconte72/lumen/wiki/Chat)
