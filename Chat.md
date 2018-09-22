@@ -59,24 +59,6 @@ Para mensagens com falha no envio:
             "status": "Falha no envio.",
         }
 ```
-# Cadastrar um Visitante
-
-## POST /visitantes
-Cadastra visitante.
-
-Parâmetros:
-
-* nome
-* telefone
-* sexo
-* idade
-* idlocal
-
-```json
-    {
-        "idVisitante": "1"
-    }
-```
 # Criar novo chat
 
 ## POST /chat
