@@ -14,3 +14,5 @@
 ## [Relatórios](https://github.com/danconte72/lumen/wiki/Relat%C3%B3rios)
 
 ## [Visitante](https://github.com/danconte72/lumen/wiki/Visitante)
+
+## [Cargo](https://github.com/danconte72/lumen/wiki/Cargos)
