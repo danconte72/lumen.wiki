@@ -1,7 +1,7 @@
 # Documentação da API
 
 
-## [Cargo](https://github.com/danconte72/lumen/wiki/Cargos)
+## [Cargos](https://github.com/danconte72/lumen/wiki/Cargos)
 
 ## [Categoria Notícia](https://github.com/danconte72/lumen/wiki/Categoria)
 
