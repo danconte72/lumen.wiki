@@ -36,7 +36,7 @@ lista usuário
 
 Adiciona um novo usúario
 
-Parametros
+Parametros:
 
 - id
 - nome
