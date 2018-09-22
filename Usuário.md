@@ -28,11 +28,11 @@ lista usuário
 
 ## Cadastrar Usuário
 
-### POST /cadastrar
+### POST cadastrar
 
 Adiciona um novo usúario
 
-Parametros:
+Parametros
 
 - id
 - nome
@@ -43,4 +43,11 @@ Parametros:
 - telefone
 - CPF
 - dataNasc
+
+Para cadastros realizados com sucesso:
+
+    {
+        "id": "1"
+    }
+
 
