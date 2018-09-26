@@ -103,7 +103,7 @@ Parâmetros:
 ```
 
 # Emitir Relatórios de mensagens
-## GET/relatorio_mensagem[/{status}][/{remetente}][/{IdUsuario}]
+## GET /relatorio_mensagem[/{status}][/{remetente}][/{IdUsuario}]
 
 Parâmetros:
 
