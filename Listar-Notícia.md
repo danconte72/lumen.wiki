@@ -1,7 +1,7 @@
-# listar noticias
-get /feed/listar
+# Notícias
+## get /feed/listar
 
-lista as noticias
+Lista as noticias.
 
 ```json
 
@@ -14,14 +14,9 @@ lista as noticias
                  "nome": "maconha"   
                     },
                     {
-                  "nome": "cocaina"      
+                  "nome": "cocaína"      
                     }
-
             ],
-            "autor":"jode"
-            
-
+            "autor":"jode"    
         },
-
-
     ]
