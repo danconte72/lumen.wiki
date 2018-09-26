@@ -36,7 +36,7 @@ Para a emissão do relatório não é obrigatório passar o atendente como parâ
 ]
 ```
 
-# Emitir Relatórios de mensagens enviadas
+# Emitir Relatórios de mensagens
 ## GET/relatorio_mensagem[/{status}][/{remetente}][/{IdUsuario}]
 
 Parâmetros:
