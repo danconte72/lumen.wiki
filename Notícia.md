@@ -1,4 +1,4 @@
-# Notícias
+# Listar Notícias
 ## Get /feed/listar
 
 Lista as noticias.
