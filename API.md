@@ -7,6 +7,8 @@
 
 ## [Chat](https://github.com/danconte72/lumen/wiki/Chat)
 
+## [Entorpecentes](https://github.com/danconte72/lumen/wiki/Entorpecente)
+
 ## [Local](https://github.com/danconte72/lumen/wiki/Local)
 
 ## [Relatórios](https://github.com/danconte72/lumen/wiki/Relat%C3%B3rios)
