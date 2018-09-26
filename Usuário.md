@@ -28,13 +28,13 @@ lista usuário
 
 ## Cadastrar Usuário
 
-### POST cadastrar
+### POST /usuario/ cadastrar
 
 Adiciona um novo usúario
 
 Parametros
 
-- id
+
 - nome
 - eMail
 - login
