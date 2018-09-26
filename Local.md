@@ -31,10 +31,11 @@ adiciona um novo local
 
 - cidade
 - bairro
-
+```json
 {
     "id": "11111"
 },
 {
     "id" : "22222"
 }
+```
