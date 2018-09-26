@@ -1,5 +1,8 @@
 # Login do usuário
 get / login
+Parâmetros:
+* Login
+* Senha
 
 ``` lista as noticias  
  login = [
