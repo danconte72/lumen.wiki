@@ -22,9 +22,6 @@ lista as noticias
             
 
         },
-        
-        {...}
-
 
 
     ]
