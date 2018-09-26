@@ -6,7 +6,7 @@ Realização do teste AUDIT, onde será processada as respostas para geração d
 
 ## **Listar por ID**
 
-## GET/listarporid/{id}
+## GET /listarporid/{id}
 
 Faz a listagem de perguntas e / ou respostas de acordo com a numeração repassada.
 
@@ -28,7 +28,7 @@ Resposta de exemplo:
 
 ## **Listar Todas as Perguntas**
 
-## GET/listarTodasPerguntas
+## GET /listarTodasPerguntas
 
 Realiza a listagem de todas as perguntas, prosseguidas em sequência da sua determinada identificação.
 
@@ -55,7 +55,7 @@ Resposta de exemplo:
 
 ## **Responder Teste**
 
-## GET/responder/{idPergunta}/{idResposta}
+## GET /responder/{idPergunta}/{idResposta}
 
 Primeiro passo para realização das respostas do teste.
 
@@ -75,7 +75,7 @@ Resposta de exemplo:
 
 ## **Responder Todas as Perguntas**
 
-## GET/responderTodas/{arrayPerguntas}/{arrayRespostas}
+## GET /responderTodas/{arrayPerguntas}/{arrayRespostas}
 
 Repassa todas as perguntas e as suas respectivas respostas.
 
@@ -102,7 +102,7 @@ Parâmetros:
 
 ## **Fazer Cálculo do Resultado do Teste**
 
-## GET/calcular/{arrayPerguntas}/{arrayRespostas}
+## GET /calcular/{arrayPerguntas}/{arrayRespostas}
 
 Realiza o cálculo dos ids das respostas referentes as respectivas perguntas escolhidas para geração do resultado e descrição do mesmo.
 
