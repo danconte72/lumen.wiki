@@ -34,7 +34,7 @@ adiciona um novo local
 
 {
     "id": "1"
-}
+},
 {
     "id" : "2"
 }
