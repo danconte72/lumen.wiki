@@ -16,3 +16,4 @@ Para o cadastro de um cargo é obrigatório o fornecimento dos parâmetros, cass
           }
 ]
 ```
+
