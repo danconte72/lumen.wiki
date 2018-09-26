@@ -1,6 +1,6 @@
 
-Cadastrar Entorpecentes
-POST/cadastrarEntorpecentes/{nome} 
+#Cadastrar Entorpecentes
+##POST/cadastrarEntorpecentes/{nome} 
 
 Para o cadastro de um entorpecente é obrigatório o fornecimento dos parâmetros, casso contrário não é permitido o cadastro.
 
