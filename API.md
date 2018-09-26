@@ -11,7 +11,7 @@
 
 ## [Local](https://github.com/danconte72/lumen/wiki/Local)
 
-##[Notícia](https://github.com/danconte72/lumen/wiki/Not%C3%ADcia)
+## [Notícia](https://github.com/danconte72/lumen/wiki/Not%C3%ADcia)
 
 ## [Relatórios](https://github.com/danconte72/lumen/wiki/Relat%C3%B3rios)
 
