@@ -102,5 +102,24 @@ Parâmetros:
     }
 ```
 
+# Emitir Relatórios de mensagens
+## GET/relatorio_mensagem[/{status}][/{remetente}][/{IdUsuario}]
+
+Parâmetros:
+
+- IdUsuario
+- status: E para enviado e N para não enviado.
+- remetente: V para visitante e A para atendente.
+
+```json
+relatorio_mensagem = [
+    {
+        "IdUsuario" : "001",        
+        "status" : "E",
+        "remetente" : "A"
+    }
+]
+```
+
 
 
