@@ -1,5 +1,5 @@
 # Notícias
-## get /feed/listar
+## Get /feed/listar
 
 Lista as noticias.
 
