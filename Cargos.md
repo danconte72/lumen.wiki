@@ -1,8 +1,27 @@
+# lista cargos
+##GET /cargos/
+
+   setores = [
+          { 
+              "nome" :"Lorivaldo Paulek",
+              "setor" :"Fisioterapeuta"
+          } ,  
+          { 
+              "nome" :"Ronaldinho Gaúcho",
+              "setor" :"Direção"
+          } 
+
+];
+
+
+
+
+
 
 
 # Cadastrar cargos 
 
-## POST/cadastrarCargos/{nome}/{setor}
+## POST/cargos/cadastrar/{nome}/{setor}
 Para o cadastro de um cargo é obrigatório o fornecimento dos parâmetros, casso contrário não é permitido o cadastro.
 ## parâmetros 
 - nome
@@ -12,7 +31,7 @@ Para o cadastro de um cargo é obrigatório o fornecimento dos parâmetros, cass
       cadastrar_cargos   = [
           { 
               "nome" :"Lorivaldo Paulek",
-              "Setor" :"Fisioterapeuta"
+              "setor" :"Fisioterapeuta"
           }
 ]
 ```
