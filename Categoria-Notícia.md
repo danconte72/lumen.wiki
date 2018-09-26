@@ -9,7 +9,7 @@ Categorias = [
         "nome" : "Álcool"
     },
     {
-        "nome" : "Intorpecentes"
+        "nome" : "Entorpecentes"
     }
 ];
 ```
@@ -20,6 +20,6 @@ Categorias = [
 
 Insere uma novo item de categoria
 
-parametros
+parâmetros
 
 - nome
