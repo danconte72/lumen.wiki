@@ -103,7 +103,7 @@ Parâmetros:
 ```
 
 # Emitir Relatórios de mensagens
-## GET /relatorio_mensagem[/{status}][/{remetente}][/{IdUsuario}]
+## GET /relatorio_mensagem[/{status}][/{remetente}][/{idUsuario}]
 
 Parâmetros:
 
@@ -114,7 +114,7 @@ Parâmetros:
 ```json
 relatorio_mensagem = [
     {
-        "IdUsuario" : "001",        
+        "idUsuario" : "001",        
         "status" : "E",
         "remetente" : "A"
     }
