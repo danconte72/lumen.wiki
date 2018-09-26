@@ -1,5 +1,5 @@
 # lista cargos
-##GET /cargos/
+## GET /cargos/
 ```json 
    setores = [
           { 
