@@ -7,14 +7,19 @@ lista local
 ```json
 local = [
     {
-        "id" : "111111"
-    },
-    {
         "cidade" : "cacador"
     },
     {
         "bairro" : "Municipios"
     }
+    {
+        "cidade" : "calmon"
+    },
+    {
+        "bairro" : "centro"
+    }
+
+ 
 ];
 ```
 ## cadastrar Local
@@ -23,7 +28,13 @@ local = [
 
 adiciona um novo local
 
-- id
+
 - cidade
 - bairro
 
+{
+    "id": "1"
+}
+{
+    "id" : "2"
+}
