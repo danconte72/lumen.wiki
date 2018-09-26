@@ -1,6 +1,6 @@
 # lista cargos
 ##GET /cargos/
-
+```json 
    setores = [
           { 
               "nome" :"Lorivaldo Paulek",
@@ -12,7 +12,7 @@
           } 
 
 ];
-
+```
 
 
 
