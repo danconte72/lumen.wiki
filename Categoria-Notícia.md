@@ -1,8 +1,9 @@
-## Listar Categoria
+# Listar Categoria
 
-### GET /categorias
+## GET /categorias
 
-lista categorias
+Lista categorias
+
 ```json
 Categorias = [
     {
@@ -14,12 +15,12 @@ Categorias = [
 ];
 ```
 
-## Cadastrar Categoria
+# Cadastrar Categoria
 
-### POST /categoria/cadastrar
+## POST /categoria/cadastrar
 
 Insere uma novo item de categoria
 
-parâmetros
+Parâmetros:
 
-- nome
+* nome
