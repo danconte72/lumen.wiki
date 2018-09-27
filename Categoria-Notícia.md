@@ -24,3 +24,18 @@ Insere uma novo item de categoria
 Parâmetros:
 
 * nome
+
+```
+Para cadastros com sucesso:
+```json
+        {
+            "status": "Ok.",
+        }
+  
+```
+Para falha no cadastro:
+```json
+        {
+            "status": "Falha no cadastro.",
+        }
+```
