@@ -47,9 +47,9 @@ Parâmetro:
 
 - filtros:
 
-1. id; &
-2. status: E para enviado e N para não enviado; &
-3. remetente: V para visitante e A para atendente.
+1. id &
+2. status: E para enviado e N para não enviado &
+3. remetente: V para visitante e A para atendente
 
 ```json
 relatorio = [
