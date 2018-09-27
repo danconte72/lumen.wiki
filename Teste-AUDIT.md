@@ -26,10 +26,6 @@ Resposta de exemplo:
 
 Realiza a listagem de todas as perguntas, prosseguidas em sequência da sua determinada identificação.
 
-Parâmetros:
-
-* null
-
 Resposta de exemplo:
 
 ```json
