@@ -9,7 +9,7 @@ Parâmetros:
 * nome
 
 ```
-    Entorpecentes = [
+    entorpecentes = [
         {
             "nome":"Maconha",
         },
