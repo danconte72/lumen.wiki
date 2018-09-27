@@ -1,9 +1,10 @@
-### GET /usuarios/
+# Listar Usuário
+## GET /usuarios/
 
-lista usuário
+Lista usuário.
 
 ```json 
-    Usuarios = [
+    usuarios = [
     { 
         "id" : "000001",
         "nome" : "volmar",
@@ -24,25 +25,22 @@ lista usuário
     } 
 ];
 ```
+# Cadastrar Usuário
 
+## POST /usuario/cadastrar
 
-## Cadastrar Usuário
+Adiciona um novo usuário.
 
-### POST /usuario/ cadastrar
+Parâmetros:
 
-Adiciona um novo usúario
-
-Parametros
-
-
-- nome
-- eMail
-- login
-- senha
-- sexo
-- telefone
-- CPF
-- dataNasc
+* nome
+* eMail
+* login
+* senha
+* sexo
+* telefone
+* CPF
+* dataNasc
 
 Para cadastros realizados com sucesso:
 
