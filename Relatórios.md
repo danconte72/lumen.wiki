@@ -52,7 +52,7 @@ Parâmetro:
 3. remetente = V para visitante e A para atendente
 
 ```json
-relatorio = [
+arrayFiltros = [
     {
         "id" : "001",        
         "status" : "E",
