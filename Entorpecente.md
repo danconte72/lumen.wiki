@@ -4,7 +4,7 @@
 
 Para o cadastro de um entorpecente é obrigatório o fornecimento dos parâmetros, caso contrário não é permitido o cadastro.
 
-parâmetros:
+Parâmetros:
 
 * nome
 
