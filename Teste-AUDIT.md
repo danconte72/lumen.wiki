@@ -1,10 +1,4 @@
-# Teste AUDIT
-
-Descrição:
-
-Realização do teste AUDIT, onde será processada as respostas para geração do resultado final.
-
-## **Listar por ID**
+# Listar por ID
 
 ## GET /listarporid/{id}
 
@@ -12,7 +6,7 @@ Faz a listagem de perguntas e / ou respostas de acordo com a numeração repassa
 
 Parâmetros:
 
-- id
+* id
 
 Resposta de exemplo:
 
@@ -26,7 +20,7 @@ Resposta de exemplo:
 }
 ```
 
-## **Listar Todas as Perguntas**
+# Listar Todas as Perguntas
 
 ## GET /listarTodasPerguntas
 
@@ -34,7 +28,7 @@ Realiza a listagem de todas as perguntas, prosseguidas em sequência da sua dete
 
 Parâmetros:
 
-- null
+* null
 
 Resposta de exemplo:
 
@@ -53,7 +47,7 @@ Resposta de exemplo:
 }
 ```
 
-## **Responder Teste**
+# Responder Teste
 
 ## GET /responder/{idPergunta}/{idResposta}
 
@@ -61,9 +55,9 @@ Primeiro passo para realização das respostas do teste.
 
 Parâmetros:
 
-- idPergunta
+* idPergunta
 
-- idResposta
+* idResposta
 
 Resposta de exemplo:
 
@@ -73,7 +67,7 @@ Resposta de exemplo:
 }
 ```
 
-## **Responder Todas as Perguntas**
+# Responder Todas as Perguntas
 
 ## GET /responderTodas/{arrayPerguntas}/{arrayRespostas}
 
@@ -81,9 +75,9 @@ Repassa todas as perguntas e as suas respectivas respostas.
 
 Parâmetros:
 
-- arrayPerguntas
+* arrayPerguntas
 
-- arrayRespostas
+* arrayRespostas
 
 ```json
 {
@@ -100,7 +94,7 @@ Parâmetros:
 }
 ```
 
-## **Fazer Cálculo do Resultado do Teste**
+# Fazer Cálculo do Resultado do Teste
 
 ## GET /calcular/{arrayPerguntas}/{arrayRespostas}
 
@@ -108,9 +102,9 @@ Realiza o cálculo dos ids das respostas referentes as respectivas perguntas esc
 
 Parâmetros:
 
-- arrayPerguntas
+* arrayPerguntas
 
-- arrayRespostas
+* arrayRespostas
 
 ```json
 {
