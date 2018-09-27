@@ -23,7 +23,8 @@
 
 ## POST /cargos/cadastrar/{nome}/{setor}
 Para o cadastro de um cargo é obrigatório o fornecimento dos parâmetros, casso contrário não é permitido o cadastro.
-## parâmetros 
+
+Parâmetros: 
 - nome
 - setor
 
