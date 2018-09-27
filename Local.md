@@ -1,8 +1,8 @@
-## Listar local
+# Listar local
 
-### GET /local
+## GET /local
 
-lista local 
+Lista local. 
 
 ```json
 local = [
@@ -18,19 +18,20 @@ local = [
     {
         "bairro" : "centro"
     }
-
- 
 ];
 ```
-## cadastrar Local
 
-### POST /local/cadastrar
+# cadastrar Local
 
-adiciona um novo local
+## POST /local/cadastrar
 
+Adiciona um novo local.
 
-- cidade
-- bairro
+Parâmetros:
+
+* cidade
+* bairro
+
 ```json
 {
     "id": "11111"
