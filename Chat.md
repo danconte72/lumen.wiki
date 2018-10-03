@@ -61,7 +61,7 @@ Para mensagens com falha no envio:
 ```
 # Criar novo chat
 
-## POST /chat{idVisitante}
+## POST /chat/{idVisitante}
 Inicia um chat.
 
 Parâmetros:
