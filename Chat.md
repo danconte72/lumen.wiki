@@ -28,7 +28,7 @@ Mensagens = [
 ```
 # Enviar Mensagens
 
-## POST /chat/{protocolo}/mensagens
+## GET /chat/enviar/{protocolo}/{texto}/{remetente}/{status}
 Enviar mensagens.
 
 Parâmetros:
@@ -61,7 +61,7 @@ Para mensagens com falha no envio:
 ```
 # Criar novo chat
 
-## POST /chat/{idVisitante}
+## GET /chat/{idVisitante}
 Inicia um chat.
 
 Parâmetros:
