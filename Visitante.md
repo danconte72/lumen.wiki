@@ -23,13 +23,13 @@ Parâmetros:
 Lista os Visitantes.
 
 ```json
-    [
+    {
        "id":"01",
        "nome":"Andrei Maurina",
        "telefone":"3567",
        "idade":"19",
        "uuid":"007"
-    ]
+    }
 ```
 
 
