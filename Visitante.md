@@ -1,6 +1,6 @@
 # Cadastrar um Visitante
 
-## POST /visitantes
+## POST /cadastrarVisitante[/{nome}/{telefone}/{sexo}/{idade}/{Local}]
 Cadastra visitante.
 
 Parâmetros:
@@ -16,3 +16,20 @@ Parâmetros:
         "idVisitante": "1"
     }
 ```
+
+# Listar Visitante
+
+## GET /visitante
+Lista os Visitantes.
+
+```json
+    [
+       "id"=> "01",
+       "nome"=> "Andrei Maurina",
+       "telefone"=> "3567",
+       "idade"=> "19",
+       "uuid"=> "007"
+    ]
+```
+
+
