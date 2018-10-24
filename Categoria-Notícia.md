@@ -25,7 +25,7 @@ Parâmetros:
 
 * nome
 
-```
+
 Para cadastros com sucesso:
 ```json
         {
