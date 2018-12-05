@@ -19,7 +19,7 @@ Listar as noticias.
    ]
    ```
 
-# Cadastrar nova Notícia
+# Cadastrar nova notícia
 ##  POST /cadastrar/noticia
 
 Criar uma nova noticia.
