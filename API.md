@@ -13,7 +13,7 @@
 
 ## [Login](https://github.com/danconte72/lumen/wiki/Login)
 
-## [Notícia](https://github.com/danconte72/lumen/wiki/Not%C3%ADcia)
+## [Notícias](https://github.com/danconte72/lumen/wiki/Notícias)
 
 ## [Relatórios](https://github.com/danconte72/lumen/wiki/Relat%C3%B3rios)
 
