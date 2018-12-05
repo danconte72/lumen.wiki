@@ -3,7 +3,7 @@
 
 Listar as noticias.
 
-```json
+```js
 
     noticias = [
         {
