@@ -1,4 +1,4 @@
-# Listar Usuário
+# Listar Usuários
 ## GET /usuarios/
 
 Lista usuário.
@@ -6,24 +6,22 @@ Lista usuário.
 ```json 
     usuarios = [
     { 
-        "id" : "000001",
-        "nome" : "volmar",
-        "eMail" : "volmar@gmail.com",
-        "login" : "volmir",
-        "sexo" : "Masculino",
-        "telefone" : "49 3567-0000",
-        "CPF" : "000.111.222-33",
-        "DataNasc" : "24-12-1924"    
+        "id": "000001",
+        "nome": "volmar",
+        "eMail": "volmar@gmail.com",
+        "sexo": "Masculino",
+        "telefone": "49 3567-0000",
+        "CPF": "000.111.222-33",
+        "DataNasc": "24-12-1924"    
     },  
     {
-        "id" : "000002",
-        "nome" : "guilherme",
-        "eMail" : "guilherme@gmail.com",
-        "login" : "guilhermino",
-        "sexo" : "Masculino",
-        "telefone" : "49 3567-1111",
-        "CPF" : "012.345.678-90",
-        "DataNasc" : "05-10-1998"
+        "id": "000002",
+        "nome": "guilherme",
+        "eMail": "guilhermer@gmail.com",
+        "sexo": "Masculino",
+        "telefone": "49 3567-1111",
+        "CPF": "012.345.678-90",
+        "DataNasc": "05-10-1998"
     } 
 ];
 ```
@@ -49,5 +47,4 @@ Para cadastros realizados com sucesso:
     {
         "id": "1"
     }
-
 
