@@ -16,7 +16,7 @@ Listar as noticias.
                     {
                   "nome": "cocaína"  
 
-
+]```
 
 # Cadastrar nova Notícia
 ##  POST /cadastrar/noticia
