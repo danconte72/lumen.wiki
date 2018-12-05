@@ -17,7 +17,7 @@
 
 ## [Relatórios](https://github.com/danconte72/lumen/wiki/Relat%C3%B3rios)
 
-## [Teste AUDIT](https://github.com/danconte72/lumen/wiki/TesteAUDIT)
+## [Teste AUDIT](https://github.com/danconte72/lumen/wiki/Teste-AUDIT)
 
 ## [Usuário](https://github.com/danconte72/lumen/wiki/Usuário)
 
