@@ -62,7 +62,7 @@ Para mensagens com falha no envio:
 # Criar novo chat
 
 ## GET /chat/{idVisitante}
-Inicia um chat.
+Inicia um novo chat.
 
 Parâmetros:
 
@@ -76,7 +76,7 @@ Parâmetros:
 # Inserir um atendente
 
 ## GET /chat/{protocolo}/atendente
-Direciona um atendente ao chat.
+Direciona um atendente ao novo chat.
 
 Parâmetros:
 
@@ -87,10 +87,10 @@ Parâmetros:
         "id": "26"
     }
 ```
-# Finalizar chat
+# Finalizar um chat
 
 ## GET /chat/{protocolo}/finalizar
-Finaliza um chat.
+Finalizar um chat.
 
 Parâmetros:
 
@@ -107,16 +107,16 @@ Parâmetros:
 
 Parâmetros:
 
-- IdUsuario
+- idUsuario
 - status: E para enviado e N para não enviado.
 - remetente: V para visitante e A para atendente.
 
 ```json
 relatorio_mensagem = [
     {
-        "idUsuario" : "001",        
-        "status" : "E",
-        "remetente" : "A"
+        "idUsuario": "001",        
+        "status": "E",
+        "remetente": "A"
     }
 ]
 ```
