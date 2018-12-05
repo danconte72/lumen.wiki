@@ -1,16 +1,16 @@
-# Listar Categoria
+# Listar as Categorias
 
 ## GET /categorias
 
-Lista categorias
+Listar as categorias
 
 ```json
-Categorias = [
+categorias = [
     {
-        "nome" : "Álcool"
+        "nome": "Álcool"
     },
     {
-        "nome" : "Entorpecentes"
+        "nome": "Entorpecentes"
     }
 ];
 ```
