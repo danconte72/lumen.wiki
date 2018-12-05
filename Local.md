@@ -7,7 +7,7 @@ Listar local.
 ```json
 local = [
     {
-        "cidade": "cacador"
+        "cidade": "Cacador"
     },
     {
         "bairro": "Municipios"
