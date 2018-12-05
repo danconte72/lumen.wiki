@@ -19,7 +19,6 @@ Listar as noticias.
 ]```
 
 
-
 # Cadastrar nova Notícia
 ## POST /cadastrar/noticia
 
