@@ -1,7 +1,7 @@
 # Listar Mensagens
 
 ## GET /chat/{protocolo}/mensagens
-Lista as mensagens.
+Listar as mensagens.
 
 Parâmetros:
 
