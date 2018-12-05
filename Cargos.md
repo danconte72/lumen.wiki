@@ -1,4 +1,4 @@
-# lista cargos
+# listar cargos
 ## GET /cargos/
 ```json 
    setores = [
