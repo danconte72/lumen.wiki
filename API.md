@@ -3,7 +3,7 @@
 
 ## [Cargos](https://github.com/danconte72/lumen/wiki/Cargos)
 
-## [Categoria Notícia](https://github.com/danconte72/lumen/wiki/Categoria)
+## [Categoria Notícia](https://github.com/danconte72/lumen/wiki/Categoria-Notícia/_edit)
 
 ## [Chat](https://github.com/danconte72/lumen/wiki/Chat)
 
