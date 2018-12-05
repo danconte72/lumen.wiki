@@ -98,7 +98,7 @@ Parâmetros:
 
 ```json
     {
-        "status": "Encerrado"
+        "status": "Encerrado!"
     }
 ```
 
