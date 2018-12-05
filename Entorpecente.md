@@ -11,7 +11,7 @@ Parâmetros:
 ```
     entorpecentes = [
         {
-            "nome":"Maconha",
+            "nome": "Maconha",
         },
     ]
 ```
