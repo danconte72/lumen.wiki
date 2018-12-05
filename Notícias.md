@@ -28,7 +28,7 @@ Parâmetros:
 - titulo
 - corpo
 - categoria
--
+
 
 ```json 
       cadastrar_nova_noticia  = [
@@ -43,7 +43,7 @@ Parâmetros:
                   "nome": "cocaína"      
                     }
             ],
-            "autor":"AZInformatica"    
+            "autor": "AZInformatica"    
         },
     ]
 
