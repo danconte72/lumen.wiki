@@ -1,6 +1,6 @@
 # Listar por ID
 
-## GET /listarporid/{id}
+## GET /listarPorId/{id}
 
 Faz a listagem de perguntas e / ou respostas de acordo com a numeração repassada.
 
@@ -12,15 +12,15 @@ Resposta de exemplo:
 
 ```json
 {
-    "1" : "1 a 2",
-    "2" : "3 a 4",
-    "3" : "5 a 6",
-    "4" : "7 a 9",
-    "5" : "10 ou mais"
+    "1": "1 a 2",
+    "2": "3 a 4",
+    "3": "5 a 6",
+    "4": "7 a 9",
+    "5": "10 ou mais"
 }
 ```
 
-# Listar Todas as Perguntas
+# Listar todas as perguntas
 
 ## GET /listarTodasPerguntas
 
@@ -59,7 +59,7 @@ Resposta de exemplo:
 
 ```json
 {
-    "1,3,5" : "5,6,2"
+    "1,3,5": "5,6,2"
 }
 ```
 
@@ -77,20 +77,20 @@ Parâmetros:
 
 ```json
 {
-    "1" : "3",
-    "2" : "5",
-    "3" : "2",
-    "4" : "4",
-    "5" : "4",
-    "6" : "1",
-    "7" : "4",
-    "8" : "3",
-    "9" : "2",
-    "10" : "1"
+    "1": "3",
+    "2": "5",
+    "3": "2",
+    "4": "4",
+    "5": "4",
+    "6": "1",
+    "7": "4",
+    "8": "3",
+    "9": "2",
+    "10": "1"
 }
 ```
 
-# Fazer Cálculo do Resultado do Teste
+# Fazer cálculo do resultado do teste
 
 ## GET /calcular/{arrayPerguntas}/{arrayRespostas}
 
