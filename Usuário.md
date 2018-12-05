@@ -18,7 +18,8 @@ Lista usuário.
     {
         "id" : "000002",
         "nome" : "guilherme",
-        "eMail" : "guilhermer@gmail.com",
+        "eMail" : "guilherme@gmail.com",
+        "login" : "guilhermino",
         "sexo" : "Masculino",
         "telefone" : "49 3567-1111",
         "CPF" : "012.345.678-90",
