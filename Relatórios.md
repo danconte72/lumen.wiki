@@ -1,4 +1,4 @@
-# Emitir relatórios localização
+# Emitir os relatórios de localização
 
 ## GET /relatorioLocalizacao[/{cidade}][/{bairro}]  
   
@@ -7,11 +7,11 @@ Bairro e cidade são facultativos, pode-se ou não passar eles como parâmetros.
 
 
 ```json 
-relatorios = [
+relatorio_Localizacao = [
     {
-        "total"   : "100",
-        "bairro"  : "Vila paraiso",
-        "cidade" : "Caçador"
+        "total": "100",
+        "bairro": "Vila paraiso",
+        "cidade": "Caçador"
     }
 ]
 
@@ -20,7 +20,7 @@ relatorios = [
 
 
 
-# Emitir relatorios atendimentos
+# Emitir os relatorios de atendimentos
 
 ## GET /relatorioAtendimento[/{atendente}]
 Para a emissão do relatório não é obrigatório passar o atendente como parâmetro quando isso ocorre o sistema gera um relatório de todos os atendimentos realizados mas casso seja passado o atendente como parâmetro ele gera um relatório somente dos atendimentos relacionados ao atendente 
@@ -30,13 +30,13 @@ Para a emissão do relatório não é obrigatório passar o atendente como parâ
 ```json 
       relatorio_Atendimentos   = [
           { 
-              "total" : "50",
-              "atendente" : "maurina"
+              "total": "50",
+              "atendente": "maurina"
           }
 ]
 ```
 
-# Emitir relatório de mensagens
+# Emitir os relatórios de mensagens
 
 ## GET /mensagem/relatorio[/{filtros}]
 
@@ -54,9 +54,9 @@ Parâmetro:
 ```json
 arrayFiltros = [
     {
-        "id" : "001",        
-        "status" : "E",
-        "remetente" : "A"
+        "id": "001",        
+        "status": "E",
+        "remetente": "A"
     }
 ]
 ```
