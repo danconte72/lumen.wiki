@@ -9,6 +9,7 @@ Lista usuário.
         "id" : "000001",
         "nome" : "volmar",
         "eMail" : "volmar@gmail.com",
+        "login" : "volmir",
         "sexo" : "Masculino",
         "telefone" : "49 3567-0000",
         "CPF" : "000.111.222-33",
