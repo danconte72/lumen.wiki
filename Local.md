@@ -2,30 +2,30 @@
 
 ## GET /local
 
-Lista local. 
+Listar local. 
 
 ```json
 local = [
     {
-        "cidade" : "cacador"
+        "cidade": "cacador"
     },
     {
-        "bairro" : "Municipios"
+        "bairro": "Municipios"
     }
     {
-        "cidade" : "calmon"
+        "cidade": "Calmon"
     },
     {
-        "bairro" : "centro"
+        "bairro": "Centro"
     }
 ];
 ```
 
-# cadastrar Local
+# Cadastrar um local
 
 ## POST /local/cadastrar
 
-Adiciona um novo local.
+Adicionar um novo local.
 
 Parâmetros:
 
@@ -34,9 +34,11 @@ Parâmetros:
 
 ```json
 {
-    "id": "11111"
+    "id": "11111",
+    "cidade": "Fraiburgo"
 },
 {
-    "id" : "22222"
+    "id": "22222"
+    "bairro": "Nossa Senhora da Aparecida"
 }
 ```
