@@ -32,7 +32,7 @@ Parâmetros:
 * cidade
 * bairro
 
-```json
+```js
 {
     "id": "11111",
     "cidade": "Fraiburgo"
