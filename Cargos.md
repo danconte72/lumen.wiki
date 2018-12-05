@@ -21,18 +21,18 @@
 
 # Cadastrar cargos 
 
-## POST /cargos/cadastrar/{nome}/{setor}
+## POST /cargos/cadastrar/{nome}/{setores}
 Para o cadastro de um cargo é obrigatório o fornecimento dos parâmetros, casso contrário não é permitido o cadastro.
 
 Parâmetros: 
 - nome
-- setor
+- setores
 
 ```json 
       cadastrar_cargos   = [
           { 
               "nome" :"Lorivaldo Paulek",
-              "setor" :"Fisioterapeuta"
+              "setores" :"Fisioterapeuta"
           }
 ]
 ```
