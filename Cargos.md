@@ -29,7 +29,7 @@ Parâmetros:
 - setor
 
 ```json 
-      cadastrar_cargos   = [
+      cadastrar_cargo  = [
           { 
               "nome" :"Lorivaldo Paulek",
               "setor" :"Fisioterapeuta"
