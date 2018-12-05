@@ -22,6 +22,8 @@ Listar as noticias.
 # Cadastrar nova Notícia
 ##  POST /cadastrar/noticia
 
+Criar uma nova noticia.
+
 Para o cadastro de um nova noticia é obrigatório o fornecimento dos parâmetros, casso contrário não é permitido o cadastro.
 
 Parâmetros: 
