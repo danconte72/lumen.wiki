@@ -26,6 +26,23 @@ Mensagens = [
 ]
 
 ```
+# Listar Atendimentos
+
+## GET /chat
+
+```json
+Mensagens = [
+    {
+        "protocolo": "1",
+        "observacao": "bem observado",
+        "entorpecente": "2",
+        "dataFim": "13/10/1998"
+    }
+]
+
+```
+
+
 # Enviar Mensagens
 
 ## GET /chat/enviar/{protocolo}/{texto}/{remetente}/{status}
