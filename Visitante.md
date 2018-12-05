@@ -1,7 +1,7 @@
 # Cadastrar um Visitante
 
 ## POST /cadastrarVisitante[/{nome}/{telefone}/{sexo}/{idade}/{Local}]
-Cadastra visitante.
+Cadastrar visitante.
 
 Parâmetros:
 
@@ -17,29 +17,29 @@ Parâmetros:
     }
 ```
 
-# Listar Visitante
+# Listar os Visitantes
 
-## GET /visitante
-Lista os Visitantes.
+## GET /visitantes
+Listar os Visitantes.
 
 ```json
-     $visitante = [
+     $visitantes = [
             {
-                "id":"01",
-                "nome":"Andrei Maurina",
-                "telefone":"3567",
-                "idade":"19",
-                "uuid":"007"
+                "id": "01",
+                "nome": "Andrei Maurina",
+                "telefone": "3567",
+                "idade": "19",
+                "uuid": "007"
             },
             {
-                "id":"02",
-                "nome":"Guilherme",
-                "telefone":"3563",
-                "idade":"20",
-                "uuid":"024"
+                "id": "02",
+                "nome": "Guilherme",
+                "telefone": "3563",
+                "idade": "20",
+                "uuid": "024"
             }
         ];
-        return $visitante;
+        return $visitantes;
 ```
 
 
