@@ -1,15 +1,15 @@
 # Login do usuário
-## Get /login
+## GET /login
 
 Parâmetros:
 
-* Login
-* Senha
+* login
+* senha
 
-``` lista as noticias  
+``` listar as noticias  
  login = [
         { 
-            "login":"matheus",
+            "login": "matheus",
             "senha": "1234" 
         },
         
