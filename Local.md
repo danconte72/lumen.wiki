@@ -1,6 +1,6 @@
 # Listar local
 
-## GET /local
+## GET /locais
 
 Listar local. 
 
