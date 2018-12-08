@@ -2,7 +2,7 @@
 ## GET /entorpecentes
 
 ```
-    entorpecente = [
+    entorpecentes = [
         {
             "nome": "Maconha",
         },
