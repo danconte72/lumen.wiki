@@ -1,3 +1,17 @@
+# Listar Entorpecente
+## GET /entorpecente/listar/{nome} 
+
+```
+    entorpecente = [
+        {
+            "nome": "Maconha",
+        },
+        {
+            "nome": "metanfetamina",
+        },
+    ]
+```
+
 
 # Cadastrar Entorpecente
 ## POST /entorpecente/cadastrar/{nome} 
