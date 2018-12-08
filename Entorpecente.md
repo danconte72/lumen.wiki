@@ -1,5 +1,5 @@
 # Listar Entorpecente
-## GET /entorpecente/listar/{nome} 
+## GET /entorpecente/listar/ 
 
 ```
     entorpecente = [
