@@ -1,22 +1,3 @@
-# Cadastrar um Visitante
-
-## POST /cadastrarVisitante[/{nome}/{telefone}/{sexo}/{idade}/{Local}]
-Cadastrar visitante.
-
-Parâmetros:
-
-* nome
-* telefone
-* sexo
-* idade
-* idlocal
-
-```json
-    {
-        "idVisitante": "1"
-    }
-```
-
 # Listar os Visitantes
 
 ## GET /visitantes
@@ -42,4 +23,22 @@ Listar os Visitantes.
         return $visitantes;
 ```
 
+# Cadastrar um Visitante
+
+## POST /visitante/cadastrar/[/{nome}/{telefone}/{sexo}/{idade}/{Local}]
+Cadastrar visitante.
+
+Parâmetros:
+
+* nome
+* telefone
+* sexo
+* idade
+* idlocal
+
+```json
+    {
+        "idVisitante": "1"
+    }
+```
 
